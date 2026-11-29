@@ -9,6 +9,19 @@
     "geom:bbox":"-0.14298,13.23317,-0.14298,13.23317",
     "geom:latitude":13.23317,
     "geom:longitude":-0.14298,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Ponyamadeni",
+    "gn:country_code":"BF",
+    "gn:dem":272,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13608463,
+    "gn:latitude":13.23317,
+    "gn:longitude":-0.14298,
+    "gn:modification_date":"2026-04-09",
+    "gn:name":"Ponyamad\u00e9ni",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428975 (Gnagna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13608463: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13608463"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012597,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Ponyamad\u00e9ni",
     "wof:parent_id":890428975,
     "wof:placetype":"locality",

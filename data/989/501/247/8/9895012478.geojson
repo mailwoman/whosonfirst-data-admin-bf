@@ -9,6 +9,19 @@
     "geom:bbox":"-0.10724,12.67437,-0.10724,12.67437",
     "geom:latitude":12.67437,
     "geom:longitude":-0.10724,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Nakodou",
+    "gn:country_code":"BF",
+    "gn:dem":269,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562428,
+    "gn:latitude":12.67437,
+    "gn:longitude":-0.10724,
+    "gn:modification_date":"2026-01-14",
+    "gn:name":"Nakodou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428975 (Gnagna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562428"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012478,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Nakodou",
     "wof:parent_id":890428975,
     "wof:placetype":"locality",

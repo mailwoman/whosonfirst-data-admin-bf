@@ -9,6 +9,19 @@
     "geom:bbox":"-4.29428,11.99967,-4.29428,11.99967",
     "geom:latitude":11.99967,
     "geom:longitude":-4.29428,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"46",
+    "gn:asciiname":"Lanfiera",
+    "gn:country_code":"BF",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12909236,
+    "gn:latitude":11.99967,
+    "gn:longitude":-4.29428,
+    "gn:modification_date":"2024-07-01",
+    "gn:name":"Lanfiera",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890416507 (Banwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12909236: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12909236"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012219,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Lanfiera",
     "wof:parent_id":890416507,
     "wof:placetype":"locality",

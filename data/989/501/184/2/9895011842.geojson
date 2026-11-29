@@ -9,6 +9,19 @@
     "geom:bbox":"0.05075,14.70124,0.05075,14.70124",
     "geom:latitude":14.70124,
     "geom:longitude":0.05075,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"33",
+    "gn:asciiname":"Inawas",
+    "gn:country_code":"BF",
+    "gn:dem":274,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12261469,
+    "gn:latitude":14.70124,
+    "gn:longitude":0.05075,
+    "gn:modification_date":"2021-07-24",
+    "gn:name":"Inawas",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413153 (Oudalan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12261469: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12261469"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011842,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Inawas",
     "wof:parent_id":890413153,
     "wof:placetype":"locality",

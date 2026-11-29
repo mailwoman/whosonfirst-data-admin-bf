@@ -9,6 +9,18 @@
     "geom:bbox":"-1.59249,12.50676,-1.59249,12.50676",
     "geom:latitude":12.50676,
     "geom:longitude":-1.59249,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Saint-Joseph",
+    "gn:country_code":"BF",
+    "gn:dem":297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11913832,
+    "gn:latitude":12.50676,
+    "gn:longitude":-1.59249,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Saint-Joseph",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421187907 (Kadiogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11913832: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11913832"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011546,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Saint-Joseph",
     "wof:parent_id":421187907,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-0.05222,14.52031,-0.05222,14.52031",
     "geom:latitude":14.52031,
     "geom:longitude":-0.05222,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Tadabat",
+    "gn:country_code":"BF",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11962663,
+    "gn:latitude":14.52031,
+    "gn:longitude":-0.05222,
+    "gn:modification_date":"2018-11-03",
+    "gn:name":"Tadabat",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890413153 (Oudalan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11962663: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11962663"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011650,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Tadabat",
     "wof:parent_id":890413153,
     "wof:placetype":"locality",

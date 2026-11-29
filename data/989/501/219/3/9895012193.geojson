@@ -9,6 +9,19 @@
     "geom:bbox":"-1.30796,13.08397,-1.30796,13.08397",
     "geom:latitude":13.08397,
     "geom:longitude":-1.30796,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"70",
+    "gn:asciiname":"Ignongo",
+    "gn:country_code":"BF",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510349,
+    "gn:latitude":13.08397,
+    "gn:longitude":-1.30796,
+    "gn:modification_date":"2023-01-25",
+    "gn:name":"Ignongo",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413147 (Sanmatenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510349: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510349"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012193,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Ignongo",
     "wof:parent_id":890413147,
     "wof:placetype":"locality",

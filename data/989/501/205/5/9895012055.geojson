@@ -9,6 +9,19 @@
     "geom:bbox":"0.20373,14.02802,0.20373,14.02802",
     "geom:latitude":14.02802,
     "geom:longitude":0.20373,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"71",
+    "gn:asciiname":"Boka",
+    "gn:country_code":"BF",
+    "gn:dem":285,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12470350,
+    "gn:latitude":14.02802,
+    "gn:longitude":0.20373,
+    "gn:modification_date":"2022-05-20",
+    "gn:name":"Boka",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413145 (S\u00e9no), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12470350: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12470350"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012055,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Boka",
     "wof:parent_id":890413145,
     "wof:placetype":"locality",

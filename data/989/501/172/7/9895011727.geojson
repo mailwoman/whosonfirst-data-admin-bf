@@ -9,6 +9,17 @@
     "geom:bbox":"-4.29263,9.66882,-4.29263,9.66882",
     "geom:latitude":9.66882,
     "geom:longitude":-4.29263,
+    "gn:asciiname":"Alidougou",
+    "gn:country_code":"BF",
+    "gn:dem":241,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12122222,
+    "gn:latitude":9.66882,
+    "gn:longitude":-4.29263,
+    "gn:modification_date":"2020-01-13",
+    "gn:name":"Alidougou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF county 890413167 (Como\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12122222: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12122222"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +71,7 @@
         }
     ],
     "wof:id":9895011727,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Alidougou",
     "wof:parent_id":890413167,
     "wof:placetype":"locality",

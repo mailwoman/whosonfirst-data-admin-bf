@@ -9,6 +9,18 @@
     "geom:bbox":"-0.28333,12.13333,-0.28333,12.13333",
     "geom:latitude":12.13333,
     "geom:longitude":-0.28333,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Kouritenga",
+    "gn:country_code":"BF",
+    "gn:dem":315,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2358701,
+    "gn:latitude":12.13333,
+    "gn:longitude":-0.28333,
+    "gn:modification_date":"2012-06-05",
+    "gn:name":"Kouritenga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890413163 (Kouritenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2358701: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2358701"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011467,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kouritenga",
     "wof:parent_id":890413163,
     "wof:placetype":"locality",

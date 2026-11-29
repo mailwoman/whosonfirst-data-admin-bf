@@ -9,6 +9,19 @@
     "geom:bbox":"-1.54778,13.3832,-1.54778,13.3832",
     "geom:latitude":13.3832,
     "geom:longitude":-1.54778,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Kora-Foulbe",
+    "gn:country_code":"BF",
+    "gn:dem":300,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450762,
+    "gn:latitude":13.3832,
+    "gn:longitude":-1.54778,
+    "gn:modification_date":"2022-03-17",
+    "gn:name":"Kora-Foulb\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428989 (Bam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450762: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450762"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012013,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kora-Foulb\u00e9",
     "wof:parent_id":890428989,
     "wof:placetype":"locality",

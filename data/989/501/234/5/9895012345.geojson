@@ -9,6 +9,19 @@
     "geom:bbox":"-2.39271,13.77239,-2.39271,13.77239",
     "geom:latitude":13.77239,
     "geom:longitude":-2.39271,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"76",
+    "gn:asciiname":"Goronga",
+    "gn:country_code":"BF",
+    "gn:dem":347,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13164098,
+    "gn:latitude":13.77239,
+    "gn:longitude":-2.39271,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Goronga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421457 (Yatenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13164098: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13164098"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012345,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Goronga",
     "wof:parent_id":890421457,
     "wof:placetype":"locality",

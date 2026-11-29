@@ -9,6 +9,19 @@
     "geom:bbox":"-4.44035,9.90202,-4.44035,9.90202",
     "geom:latitude":9.90202,
     "geom:longitude":-4.44035,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"55",
+    "gn:asciiname":"Bondokoro-Dogosse",
+    "gn:country_code":"BF",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589612,
+    "gn:latitude":9.90202,
+    "gn:longitude":-4.44035,
+    "gn:modification_date":"2026-02-28",
+    "gn:name":"Bondokoro-Dogosse",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413167 (Como\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589612: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589612"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012519,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bondokoro-Dogosse",
     "wof:parent_id":890413167,
     "wof:placetype":"locality",

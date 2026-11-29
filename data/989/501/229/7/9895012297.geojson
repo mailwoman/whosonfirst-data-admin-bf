@@ -9,6 +9,19 @@
     "geom:bbox":"-2.90155,10.99772,-2.90155,10.99772",
     "geom:latitude":10.99772,
     "geom:longitude":-2.90155,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"52",
+    "gn:asciiname":"Someteon",
+    "gn:country_code":"BF",
+    "gn:dem":227,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13163759,
+    "gn:latitude":10.99772,
+    "gn:longitude":-2.90155,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Som\u00e9t\u00e9on",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890416509 (Ioba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13163759: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13163759"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012297,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Som\u00e9t\u00e9on",
     "wof:parent_id":890416509,
     "wof:placetype":"locality",

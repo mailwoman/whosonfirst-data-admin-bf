@@ -9,6 +9,18 @@
     "geom:bbox":"-1.15629,12.98597,-1.15629,12.98597",
     "geom:latitude":12.98597,
     "geom:longitude":-1.15629,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Gofila",
+    "gn:country_code":"BF",
+    "gn:dem":343,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11948015,
+    "gn:latitude":12.98597,
+    "gn:longitude":-1.15629,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Gofila",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890413147 (Sanmatenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11948015: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11948015"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011611,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Gofila",
     "wof:parent_id":890413147,
     "wof:placetype":"locality",

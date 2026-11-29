@@ -9,6 +9,18 @@
     "geom:bbox":"-1.93635,12.60463,-1.93635,12.60463",
     "geom:latitude":12.60463,
     "geom:longitude":-1.93635,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Toeguen",
+    "gn:country_code":"BF",
+    "gn:dem":331,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11915196,
+    "gn:latitude":12.60463,
+    "gn:longitude":-1.93635,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"To\u00e9guen",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890428981 (Boulkiemd\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915196: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915196"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011570,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"To\u00e9guen",
     "wof:parent_id":890428981,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"0.17812,11.62591,0.17812,11.62591",
     "geom:latitude":11.62591,
     "geom:longitude":0.17812,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Zonguen",
+    "gn:country_code":"BF",
+    "gn:dem":253,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12261522,
+    "gn:latitude":11.62591,
+    "gn:longitude":0.17812,
+    "gn:modification_date":"2021-08-06",
+    "gn:name":"Zonguen",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12261522: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12261522"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011850,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Zonguen",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

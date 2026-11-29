@@ -9,6 +9,19 @@
     "geom:bbox":"0.41669,11.42221,0.41669,11.42221",
     "geom:latitude":11.42221,
     "geom:longitude":0.41669,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Diapare",
+    "gn:country_code":"BF",
+    "gn:dem":202,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450798,
+    "gn:latitude":11.42221,
+    "gn:longitude":0.41669,
+    "gn:modification_date":"2022-03-22",
+    "gn:name":"Diapar\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450798: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450798"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012020,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Diapar\u00e9",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-1.96944,12.59531,-1.96944,12.59531",
     "geom:latitude":12.59531,
     "geom:longitude":-1.96944,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Bingo",
+    "gn:country_code":"BF",
+    "gn:dem":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11915195,
+    "gn:latitude":12.59531,
+    "gn:longitude":-1.96944,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Bingo",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890428981 (Boulkiemd\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915195"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011569,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bingo",
     "wof:parent_id":890428981,
     "wof:placetype":"locality",

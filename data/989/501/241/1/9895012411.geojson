@@ -9,6 +9,19 @@
     "geom:bbox":"-1.56333,12.13393,-1.56333,12.13393",
     "geom:latitude":12.13393,
     "geom:longitude":-1.56333,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"47",
+    "gn:asciiname":"Bissiga",
+    "gn:country_code":"BF",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442587,
+    "gn:latitude":12.13393,
+    "gn:longitude":-1.56333,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Bissiga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693649 (Baz\u00e8ga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442587: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442587"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012411,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bissiga",
     "wof:parent_id":1108693649,
     "wof:placetype":"locality",

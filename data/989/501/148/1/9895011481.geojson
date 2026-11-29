@@ -9,6 +9,18 @@
     "geom:bbox":"-1.65186,14.16041,-1.65186,14.16041",
     "geom:latitude":14.16041,
     "geom:longitude":-1.65186,
+    "gn:admin1_code":"12",
+    "gn:asciiname":"Kourfayel",
+    "gn:country_code":"BF",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11903131,
+    "gn:latitude":14.16041,
+    "gn:longitude":-1.65186,
+    "gn:modification_date":"2018-07-15",
+    "gn:name":"Kourfayel",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890421463 (Soum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11903131: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11903131"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011481,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kourfayel",
     "wof:parent_id":890421463,
     "wof:placetype":"locality",

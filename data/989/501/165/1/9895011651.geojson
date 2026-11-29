@@ -9,6 +9,18 @@
     "geom:bbox":"1.35533,12.38888,1.35533,12.38888",
     "geom:latitude":12.38888,
     "geom:longitude":1.35533,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Barimagou",
+    "gn:country_code":"BF",
+    "gn:dem":260,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11962664,
+    "gn:latitude":12.38888,
+    "gn:longitude":1.35533,
+    "gn:modification_date":"2018-11-03",
+    "gn:name":"Barimagou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890421459 (Tapoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11962664: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11962664"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011651,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Barimagou",
     "wof:parent_id":890421459,
     "wof:placetype":"locality",

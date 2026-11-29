@@ -9,6 +9,19 @@
     "geom:bbox":"0.16175,11.40826,0.16175,11.40826",
     "geom:latitude":11.40826,
     "geom:longitude":0.16175,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Welguemsifou",
+    "gn:country_code":"BF",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12750385,
+    "gn:latitude":11.40826,
+    "gn:longitude":0.16175,
+    "gn:modification_date":"2024-04-09",
+    "gn:name":"Welguemsifou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12750385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12750385"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012213,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Welguemsifou",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

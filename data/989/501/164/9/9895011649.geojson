@@ -9,6 +9,18 @@
     "geom:bbox":"0.62523,11.29375,0.62523,11.29375",
     "geom:latitude":11.29375,
     "geom:longitude":0.62523,
+    "gn:admin1_code":"x22",
+    "gn:asciiname":"Bombontangou",
+    "gn:country_code":"BF",
+    "gn:dem":228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11951163,
+    "gn:latitude":11.29375,
+    "gn:longitude":0.62523,
+    "gn:modification_date":"2022-02-24",
+    "gn:name":"Bombontangou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890453941 (Kompienga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11951163: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11951163"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011649,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bombontangou",
     "wof:parent_id":890453941,
     "wof:placetype":"locality",

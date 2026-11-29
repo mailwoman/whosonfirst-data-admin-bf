@@ -9,6 +9,19 @@
     "geom:bbox":"-0.2225,13.3441,-0.2225,13.3441",
     "geom:latitude":13.3441,
     "geom:longitude":-0.2225,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Tanfouri",
+    "gn:country_code":"BF",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12276966,
+    "gn:latitude":13.3441,
+    "gn:longitude":-0.2225,
+    "gn:modification_date":"2021-08-21",
+    "gn:name":"Tanfouri",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428975 (Gnagna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12276966: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12276966"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011865,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Tanfouri",
     "wof:parent_id":890428975,
     "wof:placetype":"locality",

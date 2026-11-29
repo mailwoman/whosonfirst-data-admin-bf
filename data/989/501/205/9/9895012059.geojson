@@ -9,6 +9,19 @@
     "geom:bbox":"-3.84884,13.06054,-3.84884,13.06054",
     "geom:latitude":13.06054,
     "geom:longitude":-3.84884,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"58",
+    "gn:asciiname":"Kessekui",
+    "gn:country_code":"BF",
+    "gn:dem":266,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12489646,
+    "gn:latitude":13.06054,
+    "gn:longitude":-3.84884,
+    "gn:modification_date":"2022-05-31",
+    "gn:name":"Kessekui",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413165 (Kossi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12489646: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12489646"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012059,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kessekui",
     "wof:parent_id":890413165,
     "wof:placetype":"locality",

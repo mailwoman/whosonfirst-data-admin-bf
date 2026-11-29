@@ -9,6 +9,19 @@
     "geom:bbox":"0.01669,11.28294,0.01669,11.28294",
     "geom:latitude":11.28294,
     "geom:longitude":0.01669,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Bougla-Kino",
+    "gn:country_code":"BF",
+    "gn:dem":244,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631739,
+    "gn:latitude":11.28294,
+    "gn:longitude":0.01669,
+    "gn:modification_date":"2026-05-08",
+    "gn:name":"Bougla-Kino",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631739: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631739"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012607,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bougla-Kino",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

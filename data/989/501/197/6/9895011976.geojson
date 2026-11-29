@@ -9,6 +9,19 @@
     "geom:bbox":"0.67231,11.23399,0.67231,11.23399",
     "geom:latitude":11.23399,
     "geom:longitude":0.67231,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"57",
+    "gn:asciiname":"Oumpougdeni",
+    "gn:country_code":"BF",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440330,
+    "gn:latitude":11.23399,
+    "gn:longitude":0.67231,
+    "gn:modification_date":"2022-02-24",
+    "gn:name":"Oumpougd\u00e9ni",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890453941 (Kompienga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440330: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440330"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011976,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Oumpougd\u00e9ni",
     "wof:parent_id":890453941,
     "wof:placetype":"locality",

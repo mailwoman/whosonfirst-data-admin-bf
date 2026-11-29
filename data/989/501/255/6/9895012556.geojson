@@ -9,6 +9,19 @@
     "geom:bbox":"-3.85905,10.5919,-3.85905,10.5919",
     "geom:latitude":10.5919,
     "geom:longitude":-3.85905,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"55",
+    "gn:asciiname":"Fougangoue",
+    "gn:country_code":"BF",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13591814,
+    "gn:latitude":10.5919,
+    "gn:longitude":-3.85905,
+    "gn:modification_date":"2026-03-10",
+    "gn:name":"Fougangoue",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413167 (Como\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13591814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13591814"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012556,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Fougangoue",
     "wof:parent_id":890413167,
     "wof:placetype":"locality",

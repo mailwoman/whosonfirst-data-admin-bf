@@ -9,6 +9,19 @@
     "geom:bbox":"-0.33032,13.09651,-0.33032,13.09651",
     "geom:latitude":13.09651,
     "geom:longitude":-0.33032,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Folbongou",
+    "gn:country_code":"BF",
+    "gn:dem":263,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13100533,
+    "gn:latitude":13.09651,
+    "gn:longitude":-0.33032,
+    "gn:modification_date":"2024-10-10",
+    "gn:name":"Folbongou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428975 (Gnagna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13100533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13100533"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012247,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Folbongou",
     "wof:parent_id":890428975,
     "wof:placetype":"locality",

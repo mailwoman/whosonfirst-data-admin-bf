@@ -9,6 +9,19 @@
     "geom:bbox":"-4.37725,10.887,-4.37725,10.887",
     "geom:latitude":10.887,
     "geom:longitude":-4.37725,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"51",
+    "gn:asciiname":"Gnafongo",
+    "gn:country_code":"BF",
+    "gn:dem":321,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12261498,
+    "gn:latitude":10.887,
+    "gn:longitude":-4.37725,
+    "gn:modification_date":"2021-08-01",
+    "gn:name":"Gnafongo",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428969 (Houet), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12261498: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12261498"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011843,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Gnafongo",
     "wof:parent_id":890428969,
     "wof:placetype":"locality",

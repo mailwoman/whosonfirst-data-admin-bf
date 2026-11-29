@@ -9,6 +9,19 @@
     "geom:bbox":"1.87584,12.01034,1.87584,12.01034",
     "geom:latitude":12.01034,
     "geom:longitude":1.87584,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Pembiga",
+    "gn:country_code":"BF",
+    "gn:dem":302,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12360398,
+    "gn:latitude":12.01034,
+    "gn:longitude":1.87584,
+    "gn:modification_date":"2021-11-13",
+    "gn:name":"Pembiga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421459 (Tapoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12360398: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12360398"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011911,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Pembiga",
     "wof:parent_id":890421459,
     "wof:placetype":"locality",

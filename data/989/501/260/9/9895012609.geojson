@@ -9,6 +9,19 @@
     "geom:bbox":"-0.22383,12.38052,-0.22383,12.38052",
     "geom:latitude":12.38052,
     "geom:longitude":-0.22383,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"28",
+    "gn:asciiname":"Koundi",
+    "gn:country_code":"BF",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631741,
+    "gn:latitude":12.38052,
+    "gn:longitude":-0.22383,
+    "gn:modification_date":"2026-05-08",
+    "gn:name":"Koundi",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413163 (Kouritenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631741: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631741"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012609,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Koundi",
     "wof:parent_id":890413163,
     "wof:placetype":"locality",

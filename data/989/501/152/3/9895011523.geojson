@@ -9,6 +9,19 @@
     "geom:bbox":"-1.56778,12.07687,-1.56778,12.07687",
     "geom:latitude":12.07687,
     "geom:longitude":-1.56778,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"47",
+    "gn:asciiname":"Banembanto",
+    "gn:country_code":"BF",
+    "gn:dem":323,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11913349,
+    "gn:latitude":12.07687,
+    "gn:longitude":-1.56778,
+    "gn:modification_date":"2026-04-22",
+    "gn:name":"Banembanto",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693649 (Baz\u00e8ga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11913349: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11913349"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011523,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Banembanto",
     "wof:parent_id":1108693649,
     "wof:placetype":"locality",

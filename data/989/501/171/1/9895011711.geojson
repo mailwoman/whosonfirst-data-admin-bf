@@ -9,6 +9,19 @@
     "geom:bbox":"0.67514,12.20701,0.67514,12.20701",
     "geom:latitude":12.20701,
     "geom:longitude":0.67514,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"50",
+    "gn:asciiname":"Soam",
+    "gn:country_code":"BF",
+    "gn:dem":267,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12088965,
+    "gn:latitude":12.20701,
+    "gn:longitude":0.67514,
+    "gn:modification_date":"2022-10-08",
+    "gn:name":"Soam",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428971 (Gourma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12088965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12088965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011711,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Soam",
     "wof:parent_id":890428971,
     "wof:placetype":"locality",

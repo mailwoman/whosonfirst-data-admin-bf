@@ -9,6 +9,18 @@
     "geom:bbox":"-1.93628,12.52729,-1.93628,12.52729",
     "geom:latitude":12.52729,
     "geom:longitude":-1.93628,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Moyiga",
+    "gn:country_code":"BF",
+    "gn:dem":327,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":11915298,
+    "gn:latitude":12.52729,
+    "gn:longitude":-1.93628,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Moyiga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890428981 (Boulkiemd\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915298"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011578,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Moyiga",
     "wof:parent_id":890428981,
     "wof:placetype":"locality",

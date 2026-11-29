@@ -9,6 +9,18 @@
     "geom:bbox":"-1.64763,12.6998,-1.64763,12.6998",
     "geom:latitude":12.6998,
     "geom:longitude":-1.64763,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Tangsega",
+    "gn:country_code":"BF",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11915175,
+    "gn:latitude":12.6998,
+    "gn:longitude":-1.64763,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Tangs\u00e9ga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890453945 (Kourw\u00e9ogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11915175: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11915175"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011566,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Tangs\u00e9ga",
     "wof:parent_id":890453945,
     "wof:placetype":"locality",

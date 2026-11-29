@@ -9,6 +9,19 @@
     "geom:bbox":"1.48473,12.53544,1.48473,12.53544",
     "geom:latitude":12.53544,
     "geom:longitude":1.48473,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Boulmoantchangou",
+    "gn:country_code":"BF",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450780,
+    "gn:latitude":12.53544,
+    "gn:longitude":1.48473,
+    "gn:modification_date":"2022-03-18",
+    "gn:name":"Boulmoantchangou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421459 (Tapoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450780: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450780"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012017,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Boulmoantchangou",
     "wof:parent_id":890421459,
     "wof:placetype":"locality",

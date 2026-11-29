@@ -9,6 +9,19 @@
     "geom:bbox":"-0.00153,12.09199,-0.00153,12.09199",
     "geom:latitude":12.09199,
     "geom:longitude":-0.00153,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"28",
+    "gn:asciiname":"Diangaie",
+    "gn:country_code":"BF",
+    "gn:dem":324,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13354229,
+    "gn:latitude":12.09199,
+    "gn:longitude":-0.00153,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Diangaie",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428971 (Gourma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13354229: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13354229"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012396,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Diangaie",
     "wof:parent_id":890428971,
     "wof:placetype":"locality",
