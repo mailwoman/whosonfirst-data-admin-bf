@@ -9,6 +9,19 @@
     "geom:bbox":"-0.97633,14.00575,-0.97633,14.00575",
     "geom:latitude":14.00575,
     "geom:longitude":-0.97633,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"40",
+    "gn:asciiname":"Palal-Sambo",
+    "gn:country_code":"BF",
+    "gn:dem":301,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12035952,
+    "gn:latitude":14.00575,
+    "gn:longitude":-0.97633,
+    "gn:modification_date":"2019-03-24",
+    "gn:name":"Palal-Sambo",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421463 (Soum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12035952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12035952"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011700,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Palal-Sambo",
     "wof:parent_id":890421463,
     "wof:placetype":"locality",

@@ -9,7 +9,20 @@
     "geom:bbox":"1.77718,11.73748,1.77718,11.73748",
     "geom:latitude":11.73748,
     "geom:longitude":1.77718,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Namponkore",
+    "gn:country_code":"BF",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12217144,
+    "gn:latitude":11.73748,
+    "gn:longitude":1.77718,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Namponkor\u00e9",
     "gn:population":16423,
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890421459 (Tapoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217144: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217144"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895011776,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Namponkor\u00e9",
     "wof:parent_id":890421459,
     "wof:placetype":"locality",

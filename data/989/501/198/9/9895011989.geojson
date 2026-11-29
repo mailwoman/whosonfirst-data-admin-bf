@@ -9,6 +9,19 @@
     "geom:bbox":"-0.24754,11.21683,-0.24754,11.21683",
     "geom:latitude":11.21683,
     "geom:longitude":-0.24754,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"49",
+    "gn:asciiname":"Mogande-Peulh",
+    "gn:country_code":"BF",
+    "gn:dem":189,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440361,
+    "gn:latitude":11.21683,
+    "gn:longitude":-0.24754,
+    "gn:modification_date":"2022-02-26",
+    "gn:name":"Mogand\u00e9-Peulh",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428983 (Boulgou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440361: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440361"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011989,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Mogand\u00e9-Peulh",
     "wof:parent_id":890428983,
     "wof:placetype":"locality",

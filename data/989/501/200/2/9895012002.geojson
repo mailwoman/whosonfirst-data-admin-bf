@@ -9,6 +9,19 @@
     "geom:bbox":"0.3259,14.0084,0.3259,14.0084",
     "geom:latitude":14.0084,
     "geom:longitude":0.3259,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"71",
+    "gn:asciiname":"Tondobi",
+    "gn:country_code":"BF",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440546,
+    "gn:latitude":14.0084,
+    "gn:longitude":0.3259,
+    "gn:modification_date":"2022-03-12",
+    "gn:name":"Tondobi",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413145 (S\u00e9no), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440546: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440546"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012002,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Tondobi",
     "wof:parent_id":890413145,
     "wof:placetype":"locality",

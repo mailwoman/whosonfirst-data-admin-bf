@@ -9,6 +9,19 @@
     "geom:bbox":"0.69693,13.17331,0.69693,13.17331",
     "geom:latitude":13.17331,
     "geom:longitude":0.69693,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"75",
+    "gn:asciiname":"Kossi",
+    "gn:country_code":"BF",
+    "gn:dem":255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12206805,
+    "gn:latitude":13.17331,
+    "gn:longitude":0.69693,
+    "gn:modification_date":"2021-01-02",
+    "gn:name":"Kossi",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890422529 (Yagha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12206805: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12206805"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011768,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kossi",
     "wof:parent_id":890422529,
     "wof:placetype":"locality",

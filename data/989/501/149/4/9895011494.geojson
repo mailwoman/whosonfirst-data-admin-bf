@@ -9,6 +9,18 @@
     "geom:bbox":"-1.68612,12.26264,-1.68612,12.26264",
     "geom:latitude":12.26264,
     "geom:longitude":-1.68612,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Dazankiema",
+    "gn:country_code":"BF",
+    "gn:dem":339,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911807,
+    "gn:latitude":12.26264,
+    "gn:longitude":-1.68612,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Dazanki\u00e9ma",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421187907 (Kadiogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911807: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911807"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011494,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Dazanki\u00e9ma",
     "wof:parent_id":421187907,
     "wof:placetype":"locality",

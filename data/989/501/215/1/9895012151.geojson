@@ -9,6 +9,19 @@
     "geom:bbox":"-0.23245,12.9547,-0.23245,12.9547",
     "geom:latitude":12.9547,
     "geom:longitude":-0.23245,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Ouapassi",
+    "gn:country_code":"BF",
+    "gn:dem":290,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495384,
+    "gn:latitude":12.9547,
+    "gn:longitude":-0.23245,
+    "gn:modification_date":"2022-10-23",
+    "gn:name":"Ouapassi",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428975 (Gnagna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495384: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495384"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012151,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Ouapassi",
     "wof:parent_id":890428975,
     "wof:placetype":"locality",

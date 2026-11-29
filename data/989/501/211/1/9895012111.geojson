@@ -9,6 +9,19 @@
     "geom:bbox":"0.26882,11.85273,0.26882,11.85273",
     "geom:latitude":11.85273,
     "geom:longitude":0.26882,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"50",
+    "gn:asciiname":"Bandaoghin",
+    "gn:country_code":"BF",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12494053,
+    "gn:latitude":11.85273,
+    "gn:longitude":0.26882,
+    "gn:modification_date":"2022-09-17",
+    "gn:name":"Bandaoghin",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428971 (Gourma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12494053: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12494053"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012111,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bandaoghin",
     "wof:parent_id":890428971,
     "wof:placetype":"locality",

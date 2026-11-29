@@ -9,6 +9,19 @@
     "geom:bbox":"1.5131,11.82269,1.5131,11.82269",
     "geom:latitude":11.82269,
     "geom:longitude":1.5131,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Kogodi",
+    "gn:country_code":"BF",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511181,
+    "gn:latitude":11.82269,
+    "gn:longitude":1.5131,
+    "gn:modification_date":"2023-02-10",
+    "gn:name":"Kogodi",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421459 (Tapoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511181: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511181"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012195,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kogodi",
     "wof:parent_id":890421459,
     "wof:placetype":"locality",

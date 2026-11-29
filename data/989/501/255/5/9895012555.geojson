@@ -9,6 +9,19 @@
     "geom:bbox":"-4.08144,10.3945,-4.08144,10.3945",
     "geom:latitude":10.3945,
     "geom:longitude":-4.08144,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"55",
+    "gn:asciiname":"Manifele",
+    "gn:country_code":"BF",
+    "gn:dem":332,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13591766,
+    "gn:latitude":10.3945,
+    "gn:longitude":-4.08144,
+    "gn:modification_date":"2026-03-10",
+    "gn:name":"Manifele",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413167 (Como\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13591766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13591766"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012555,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Manifele",
     "wof:parent_id":890413167,
     "wof:placetype":"locality",

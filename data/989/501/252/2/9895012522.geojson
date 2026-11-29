@@ -9,6 +9,19 @@
     "geom:bbox":"-4.31731,10.21806,-4.31731,10.21806",
     "geom:latitude":10.21806,
     "geom:longitude":-4.31731,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"55",
+    "gn:asciiname":"Madiasso",
+    "gn:country_code":"BF",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13589858,
+    "gn:latitude":10.21806,
+    "gn:longitude":-4.31731,
+    "gn:modification_date":"2026-02-28",
+    "gn:name":"Madiasso",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413167 (Como\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13589858: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13589858"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012522,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Madiasso",
     "wof:parent_id":890413167,
     "wof:placetype":"locality",

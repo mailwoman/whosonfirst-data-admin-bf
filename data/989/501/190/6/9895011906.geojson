@@ -9,6 +9,19 @@
     "geom:bbox":"-4.33708,9.82967,-4.33708,9.82967",
     "geom:latitude":9.82967,
     "geom:longitude":-4.33708,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"55",
+    "gn:asciiname":"Niamango",
+    "gn:country_code":"BF",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12358665,
+    "gn:latitude":9.82967,
+    "gn:longitude":-4.33708,
+    "gn:modification_date":"2026-03-01",
+    "gn:name":"Niamango",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413167 (Como\u00e9), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12358665: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12358665"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011906,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Niamango",
     "wof:parent_id":890413167,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-4.41736,10.80865,-4.41736,10.80865",
     "geom:latitude":10.80865,
     "geom:longitude":-4.41736,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"51",
+    "gn:asciiname":"Nadrifa",
+    "gn:country_code":"BF",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13591674,
+    "gn:latitude":10.80865,
+    "gn:longitude":-4.41736,
+    "gn:modification_date":"2026-03-09",
+    "gn:name":"Nadrifa",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428969 (Houet), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13591674: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13591674"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012547,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Nadrifa",
     "wof:parent_id":890428969,
     "wof:placetype":"locality",

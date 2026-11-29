@@ -9,6 +9,19 @@
     "geom:bbox":"-0.10186,12.43141,-0.10186,12.43141",
     "geom:latitude":12.43141,
     "geom:longitude":-0.10186,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"21",
+    "gn:asciiname":"Sagadou",
+    "gn:country_code":"BF",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631733,
+    "gn:latitude":12.43141,
+    "gn:longitude":-0.10186,
+    "gn:modification_date":"2026-05-07",
+    "gn:name":"Sagadou",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428975 (Gnagna), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631733: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631733"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012602,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Sagadou",
     "wof:parent_id":890428975,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"0.87826,13.48168,0.87826,13.48168",
     "geom:latitude":13.48168,
     "geom:longitude":0.87826,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"75",
+    "gn:asciiname":"Kankantiari",
+    "gn:country_code":"BF",
+    "gn:dem":248,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12172985,
+    "gn:latitude":13.48168,
+    "gn:longitude":0.87826,
+    "gn:modification_date":"2020-06-28",
+    "gn:name":"Kankantiari",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890422529 (Yagha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12172985: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12172985"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011740,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kankantiari",
     "wof:parent_id":890422529,
     "wof:placetype":"locality",

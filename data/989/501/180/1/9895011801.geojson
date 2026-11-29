@@ -9,6 +9,19 @@
     "geom:bbox":"1.26528,11.39988,1.26528,11.39988",
     "geom:latitude":11.39988,
     "geom:longitude":1.26528,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"57",
+    "gn:asciiname":"Tanli",
+    "gn:country_code":"BF",
+    "gn:dem":228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12238241,
+    "gn:latitude":11.39988,
+    "gn:longitude":1.26528,
+    "gn:modification_date":"2024-11-15",
+    "gn:name":"Tanli",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890453941 (Kompienga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12238241: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12238241"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011801,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Tanli",
     "wof:parent_id":890453941,
     "wof:placetype":"locality",

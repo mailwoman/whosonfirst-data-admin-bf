@@ -9,6 +9,18 @@
     "geom:bbox":"-1.75513,12.42553,-1.75513,12.42553",
     "geom:latitude":12.42553,
     "geom:longitude":-1.75513,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Yitaore",
+    "gn:country_code":"BF",
+    "gn:dem":347,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11911129,
+    "gn:latitude":12.42553,
+    "gn:longitude":-1.75513,
+    "gn:modification_date":"2018-08-10",
+    "gn:name":"Yitaor\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890453945 (Kourw\u00e9ogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11911129: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11911129"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011484,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Yitaor\u00e9",
     "wof:parent_id":890453945,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-4.1728,12.7144,-4.1728,12.7144",
     "geom:latitude":12.7144,
     "geom:longitude":-4.1728,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"58",
+    "gn:asciiname":"Bassam",
+    "gn:country_code":"BF",
+    "gn:dem":305,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503628,
+    "gn:latitude":12.7144,
+    "gn:longitude":-4.1728,
+    "gn:modification_date":"2022-12-30",
+    "gn:name":"Bassam",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413165 (Kossi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503628: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503628"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012172,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bassam",
     "wof:parent_id":890413165,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-0.50937,11.02981,-0.50937,11.02981",
     "geom:latitude":11.02981,
     "geom:longitude":-0.50937,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"49",
+    "gn:asciiname":"Bougreboko",
+    "gn:country_code":"BF",
+    "gn:dem":292,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12508906,
+    "gn:latitude":11.02981,
+    "gn:longitude":-0.50937,
+    "gn:modification_date":"2023-01-15",
+    "gn:name":"Bougr\u00e9boko",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428983 (Boulgou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12508906: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12508906"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012190,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bougr\u00e9boko",
     "wof:parent_id":890428983,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-1.51302,13.59103,-1.51302,13.59103",
     "geom:latitude":13.59103,
     "geom:longitude":-1.51302,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"15",
+    "gn:asciiname":"Zomkalga",
+    "gn:country_code":"BF",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12397594,
+    "gn:latitude":13.59103,
+    "gn:longitude":-1.51302,
+    "gn:modification_date":"2021-12-19",
+    "gn:name":"Zomkalga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428989 (Bam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12397594: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12397594"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011926,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Zomkalga",
     "wof:parent_id":890428989,
     "wof:placetype":"locality",

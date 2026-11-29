@@ -9,6 +9,19 @@
     "geom:bbox":"-0.93567,12.98304,-0.93567,12.98304",
     "geom:latitude":12.98304,
     "geom:longitude":-0.93567,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"70",
+    "gn:asciiname":"Soma-Peulh",
+    "gn:country_code":"BF",
+    "gn:dem":341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503656,
+    "gn:latitude":12.98304,
+    "gn:longitude":-0.93567,
+    "gn:modification_date":"2023-01-01",
+    "gn:name":"Soma-Peulh",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413147 (Sanmatenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503656: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503656"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012177,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Soma-Peulh",
     "wof:parent_id":890413147,
     "wof:placetype":"locality",

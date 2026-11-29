@@ -9,6 +9,19 @@
     "geom:bbox":"-0.49056,11.18601,-0.49056,11.18601",
     "geom:latitude":11.18601,
     "geom:longitude":-0.49056,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"49",
+    "gn:asciiname":"Barganse-Peulh",
+    "gn:country_code":"BF",
+    "gn:dem":240,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12324184,
+    "gn:latitude":11.18601,
+    "gn:longitude":-0.49056,
+    "gn:modification_date":"2021-09-17",
+    "gn:name":"Bargans\u00e9-Peulh",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428983 (Boulgou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12324184: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12324184"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011878,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Bargans\u00e9-Peulh",
     "wof:parent_id":890428983,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-0.08896,11.46995,-0.08896,11.46995",
     "geom:latitude":11.46995,
     "geom:longitude":-0.08896,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Tessoaghin",
+    "gn:country_code":"BF",
+    "gn:dem":239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12420912,
+    "gn:latitude":11.46995,
+    "gn:longitude":-0.08896,
+    "gn:modification_date":"2022-02-05",
+    "gn:name":"Tessoaghin",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12420912: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12420912"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011956,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Tessoaghin",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

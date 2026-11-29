@@ -9,6 +9,18 @@
     "geom:bbox":"-2.01307,11.19346,-2.01307,11.19346",
     "geom:latitude":11.19346,
     "geom:longitude":-2.01307,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Sissili",
+    "gn:country_code":"BF",
+    "gn:dem":321,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2355485,
+    "gn:latitude":11.19346,
+    "gn:longitude":-2.01307,
+    "gn:modification_date":"2013-01-10",
+    "gn:name":"Sissili",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890421465 (Sissili), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2355485: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2355485"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011464,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Sissili",
     "wof:parent_id":890421465,
     "wof:placetype":"locality",

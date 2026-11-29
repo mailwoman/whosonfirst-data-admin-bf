@@ -9,6 +9,18 @@
     "geom:bbox":"-1.49918,12.35058,-1.49918,12.35058",
     "geom:latitude":12.35058,
     "geom:longitude":-1.49918,
+    "gn:admin1_code":"x24",
+    "gn:asciiname":"Kalgondin",
+    "gn:country_code":"BF",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11875613,
+    "gn:latitude":12.35058,
+    "gn:longitude":-1.49918,
+    "gn:modification_date":"2018-05-28",
+    "gn:name":"Kalgondin",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 421187907 (Kadiogo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11875613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11875613"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011480,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kalgondin",
     "wof:parent_id":421187907,
     "wof:placetype":"locality",

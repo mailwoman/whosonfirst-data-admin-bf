@@ -9,6 +9,19 @@
     "geom:bbox":"-3.79938,10.09331,-3.79938,10.09331",
     "geom:latitude":10.09331,
     "geom:longitude":-3.79938,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"69",
+    "gn:asciiname":"Kalembokora",
+    "gn:country_code":"BF",
+    "gn:dem":383,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12470272,
+    "gn:latitude":10.09331,
+    "gn:longitude":-3.79938,
+    "gn:modification_date":"2022-05-12",
+    "gn:name":"Kalembokora",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413151 (Poni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12470272: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12470272"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012045,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kalembokora",
     "wof:parent_id":890413151,
     "wof:placetype":"locality",

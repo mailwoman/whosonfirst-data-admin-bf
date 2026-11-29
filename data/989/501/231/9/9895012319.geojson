@@ -9,6 +9,19 @@
     "geom:bbox":"-2.25889,13.80562,-2.25889,13.80562",
     "geom:latitude":13.80562,
     "geom:longitude":-2.25889,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"76",
+    "gn:asciiname":"Pelma",
+    "gn:country_code":"BF",
+    "gn:dem":335,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13164072,
+    "gn:latitude":13.80562,
+    "gn:longitude":-2.25889,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Pelma",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421457 (Yatenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13164072: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13164072"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012319,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Pelma",
     "wof:parent_id":890421457,
     "wof:placetype":"locality",

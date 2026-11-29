@@ -9,6 +9,18 @@
     "geom:bbox":"-3.69542,11.23562,-3.69542,11.23562",
     "geom:latitude":11.23562,
     "geom:longitude":-3.69542,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Koumbia",
+    "gn:country_code":"BF",
+    "gn:dem":320,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2358791,
+    "gn:latitude":11.23562,
+    "gn:longitude":-3.69542,
+    "gn:modification_date":"2013-01-10",
+    "gn:name":"Koumbia",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890422527 (Tuy), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2358791: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2358791"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011469,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Koumbia",
     "wof:parent_id":890422527,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-0.11281,12.00299,-0.11281,12.00299",
     "geom:latitude":12.00299,
     "geom:longitude":-0.11281,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"28",
+    "gn:asciiname":"Pikoinse",
+    "gn:country_code":"BF",
+    "gn:dem":333,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631749,
+    "gn:latitude":12.00299,
+    "gn:longitude":-0.11281,
+    "gn:modification_date":"2026-05-08",
+    "gn:name":"Pikoins\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428971 (Gourma), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631749: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631749"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012615,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Pikoins\u00e9",
     "wof:parent_id":890428971,
     "wof:placetype":"locality",

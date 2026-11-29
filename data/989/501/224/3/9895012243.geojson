@@ -9,6 +9,19 @@
     "geom:bbox":"0.2781,11.11262,0.2781,11.11262",
     "geom:latitude":11.11262,
     "geom:longitude":0.2781,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Ouedogo",
+    "gn:country_code":"BF",
+    "gn:dem":228,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13061071,
+    "gn:latitude":11.11262,
+    "gn:longitude":0.2781,
+    "gn:modification_date":"2024-09-11",
+    "gn:name":"Ou\u00e9dogo",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13061071: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13061071"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012243,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Ou\u00e9dogo",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

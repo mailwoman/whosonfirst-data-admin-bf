@@ -9,6 +9,18 @@
     "geom:bbox":"-1.2029,12.59215,-1.2029,12.59215",
     "geom:latitude":12.59215,
     "geom:longitude":-1.2029,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Mesmnoghin",
+    "gn:country_code":"BF",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11947755,
+    "gn:latitude":12.59215,
+    "gn:longitude":-1.2029,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"Mesmnoghin",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890413157 (Oubritenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11947755: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11947755"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011589,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Mesmnoghin",
     "wof:parent_id":890413157,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-0.26285,11.21719,-0.26285,11.21719",
     "geom:latitude":11.21719,
     "geom:longitude":-0.26285,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"49",
+    "gn:asciiname":"Nohao",
+    "gn:country_code":"BF",
+    "gn:dem":186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440360,
+    "gn:latitude":11.21719,
+    "gn:longitude":-0.26285,
+    "gn:modification_date":"2022-02-26",
+    "gn:name":"Nohao",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890428983 (Boulgou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440360: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440360"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011988,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Nohao",
     "wof:parent_id":890428983,
     "wof:placetype":"locality",

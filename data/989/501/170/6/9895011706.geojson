@@ -9,6 +9,19 @@
     "geom:bbox":"0.90735,13.44114,0.90735,13.44114",
     "geom:latitude":13.44114,
     "geom:longitude":0.90735,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"75",
+    "gn:asciiname":"Boundore",
+    "gn:country_code":"BF",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":12076761,
+    "gn:latitude":13.44114,
+    "gn:longitude":0.90735,
+    "gn:modification_date":"2019-08-24",
+    "gn:name":"Boundor\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890422529 (Yagha), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12076761: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12076761"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011706,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Boundor\u00e9",
     "wof:parent_id":890422529,
     "wof:placetype":"locality",

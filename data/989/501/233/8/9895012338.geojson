@@ -9,6 +9,19 @@
     "geom:bbox":"-2.4331,13.97849,-2.4331,13.97849",
     "geom:latitude":13.97849,
     "geom:longitude":-2.4331,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"76",
+    "gn:asciiname":"Kossopore",
+    "gn:country_code":"BF",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13164091,
+    "gn:latitude":13.97849,
+    "gn:longitude":-2.4331,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Kossopor\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421457 (Yatenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13164091: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13164091"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012338,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kossopor\u00e9",
     "wof:parent_id":890421457,
     "wof:placetype":"locality",

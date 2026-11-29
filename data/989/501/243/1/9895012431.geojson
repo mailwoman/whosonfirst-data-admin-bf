@@ -9,6 +9,19 @@
     "geom:bbox":"0.21293,11.43801,0.21293,11.43801",
     "geom:latitude":11.43801,
     "geom:longitude":0.21293,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"59",
+    "gn:asciiname":"Dazenre",
+    "gn:country_code":"BF",
+    "gn:dem":288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13494831,
+    "gn:latitude":11.43801,
+    "gn:longitude":0.21293,
+    "gn:modification_date":"2025-08-09",
+    "gn:name":"Dazenr\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13494831: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13494831"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012431,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Dazenr\u00e9",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

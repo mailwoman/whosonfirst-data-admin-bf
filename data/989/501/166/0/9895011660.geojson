@@ -9,6 +9,18 @@
     "geom:bbox":"-1.36841,12.08298,-1.36841,12.08298",
     "geom:latitude":12.08298,
     "geom:longitude":-1.36841,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Konkosse",
+    "gn:country_code":"BF",
+    "gn:dem":316,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11980293,
+    "gn:latitude":12.08298,
+    "gn:longitude":-1.36841,
+    "gn:modification_date":"2018-12-07",
+    "gn:name":"Konkoss\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693649 (Baz\u00e8ga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11980293: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11980293"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895011660,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Konkoss\u00e9",
     "wof:parent_id":1108693649,
     "wof:placetype":"locality",

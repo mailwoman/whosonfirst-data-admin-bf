@@ -9,6 +9,19 @@
     "geom:bbox":"1.98564,11.86379,1.98564,11.86379",
     "geom:latitude":11.86379,
     "geom:longitude":1.98564,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"42",
+    "gn:asciiname":"Tiontionga",
+    "gn:country_code":"BF",
+    "gn:dem":248,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12176011,
+    "gn:latitude":11.86379,
+    "gn:longitude":1.98564,
+    "gn:modification_date":"2020-08-01",
+    "gn:name":"Tiontionga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421459 (Tapoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12176011: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12176011"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011752,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Tiontionga",
     "wof:parent_id":890421459,
     "wof:placetype":"locality",

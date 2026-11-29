@@ -9,6 +9,19 @@
     "geom:bbox":"0.40052,11.03453,0.40052,11.03453",
     "geom:latitude":11.03453,
     "geom:longitude":0.40052,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"57",
+    "gn:asciiname":"Kouapendi",
+    "gn:country_code":"BF",
+    "gn:dem":210,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12494075,
+    "gn:latitude":11.03453,
+    "gn:longitude":0.40052,
+    "gn:modification_date":"2022-09-20",
+    "gn:name":"Kouapendi",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421707 (Koulp\u00e9logo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12494075: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12494075"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012119,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kouapendi",
     "wof:parent_id":890421707,
     "wof:placetype":"locality",

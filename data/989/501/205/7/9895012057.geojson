@@ -9,6 +9,19 @@
     "geom:bbox":"-0.25013,12.33415,-0.25013,12.33415",
     "geom:latitude":12.33415,
     "geom:longitude":-0.25013,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"28",
+    "gn:asciiname":"Kombeole",
+    "gn:country_code":"BF",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12489591,
+    "gn:latitude":12.33415,
+    "gn:longitude":-0.25013,
+    "gn:modification_date":"2022-05-26",
+    "gn:name":"Kombeol\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890413163 (Kouritenga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12489591: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12489591"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012057,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kombeol\u00e9",
     "wof:parent_id":890413163,
     "wof:placetype":"locality",

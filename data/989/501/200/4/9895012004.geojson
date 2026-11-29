@@ -9,6 +9,19 @@
     "geom:bbox":"-2.82316,13.12196,-2.82316,13.12196",
     "geom:latitude":13.12196,
     "geom:longitude":-2.82316,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"73",
+    "gn:asciiname":"Toaga",
+    "gn:country_code":"BF",
+    "gn:dem":307,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440550,
+    "gn:latitude":13.12196,
+    "gn:longitude":-2.82316,
+    "gn:modification_date":"2022-03-13",
+    "gn:name":"Toaga",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421461 (Sourou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440550: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440550"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895012004,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Toaga",
     "wof:parent_id":890421461,
     "wof:placetype":"locality",

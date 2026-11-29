@@ -9,6 +9,19 @@
     "geom:bbox":"-1.63595,14.07677,-1.63595,14.07677",
     "geom:latitude":14.07677,
     "geom:longitude":-1.63595,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"40",
+    "gn:asciiname":"Wouro Saba",
+    "gn:country_code":"BF",
+    "gn:dem":297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12148883,
+    "gn:latitude":14.07677,
+    "gn:longitude":-1.63595,
+    "gn:modification_date":"2020-03-29",
+    "gn:name":"Wouro Saba",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890421463 (Soum), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12148883: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12148883"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895011730,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Wouro Saba",
     "wof:parent_id":890421463,
     "wof:placetype":"locality",

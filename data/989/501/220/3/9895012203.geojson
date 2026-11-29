@@ -9,7 +9,20 @@
     "geom:bbox":"0.72365,11.08169,0.72365,11.08169",
     "geom:latitude":11.08169,
     "geom:longitude":0.72365,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"57",
+    "gn:asciiname":"Kompienga",
+    "gn:country_code":"BF",
+    "gn:dem":159,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":12640344,
+    "gn:latitude":11.08169,
+    "gn:longitude":0.72365,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Kompienga",
     "gn:population":15024,
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"BF",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 890453941 (Kompienga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640344"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895012203,
-    "wof:lastmodified":1795735011,
+    "wof:lastmodified":1795932365,
     "wof:name":"Kompienga",
     "wof:parent_id":890453941,
     "wof:placetype":"locality",
